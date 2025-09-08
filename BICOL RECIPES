@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en">
+<head>  <meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bicol Express Recipe</title>  <style>   
+ <body background="BICOL EXPRESS34.jpg">  
+ h1, h2, p, ul, ol {      background-color: rgba(255, 255, 255, 0.85);      padding: 10px;      border-radius: 8px;    }  
+  h1 {      text-align: center;      color: #b91c1c;    }  
+  h2 {      margin-top: 30px;      color: #2d3748;    }   
+ ul, ol {      margin-left: 20px;    }  
+  .video {      text-align: center;      margin: 20px 0;    }  
+  iframe {      width: 100%;      max-width: 560px;      height: 315px;      border: none;    } 
+ </style></head><body> 
+ <h1>Bicol Express Recipe</h1> 
+ <p>A comforting and spicy Filipino dish made by simmering pork in coconut milk with chilies and shrimp paste. Simple, flavorful, and perfect with rice.</p> 
+ <h2>Ingredients</h2>  <ul>    
+<li>500g pork belly, sliced into cubes</li>  
+  <li>1 onion, chopped</li>  
+  <li>4 cloves garlic, minced</li>   
+ <li>2 tbsp shrimp paste (bagoong)</li> 
+   <li>1-2 cups coconut milk</li>  
+  <li>5-8 chili peppers (adjust to taste)</li> 
+   <li>1 tbsp cooking oil</li>  
+  <li>Salt and pepper to taste</li>  </ul>
+  <h2>Steps</h2>  <ol>   
+ <li>Heat oil in a pan, sauté garlic and onion.</li>
+    <li>Add pork and cook until lightly browned.</li> 
+   <li>Stir in shrimp paste and cook for 2 minutes.</li>  
+  <li>Pour in coconut milk and bring to a boil.</li>   
+ <li>Add chili peppers and simmer until pork is tender and sauce thickens.</li> 
+   <li>Season with salt and pepper. Serve with rice.</li>  </ol>
+  <h2>Video Tutorial</h2>  <div class="video">    
+<iframe src="https://www.youtube.com/embed/yYraywPjXBM" allowfullscreen></iframe>  
+</div>
+</body>
+</html>
+
